@@ -193,6 +193,10 @@ Diagnostic exports:
 
 See [CHANGELOG.md](CHANGELOG.md) for the full version history.
 
+## License
+
+SwitchInfoNX is licensed under the [Apache License 2.0](LICENSE).
+
 ---
 
 <div align="center">
